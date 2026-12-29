@@ -1,0 +1,15 @@
+{
+  "name": "lightspeed",
+  "description": "The Lightspeed plugin for Claude Code.",
+  "owner": {
+    "name": "Lightspeed",
+    "url": "https://www.tolightspeed.com"
+  },
+  "plugins": [
+    {
+      "name": "lightspeed",
+      "source": "./",
+      "description": "Make and edit video, images, audio and 3D models from Claude Code, in a remote GPU studio."
+    }
+  ]
+}

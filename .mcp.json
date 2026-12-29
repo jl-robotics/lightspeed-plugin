@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "lightspeed": {
+      "type": "http",
+      "url": "https://agents.tolightspeed.com/mcp"
+    }
+  }
+}
