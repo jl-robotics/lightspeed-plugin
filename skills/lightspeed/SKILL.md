@@ -33,8 +33,9 @@ This plugin connects to the Lightspeed MCP server, `https://agents.tolightspeed.
 person signs in with their own account, in their browser; there is no key to copy.
 
 If the Lightspeed tools (`create_project`, `list_projects`, `exec`) are missing, or a call
-returns an error that starts with `Unauthorized`, ask the person to open `/mcp`, pick the
-`lightspeed` server and authenticate. You can't do this for them. Then call `list_projects`:
+returns an error that starts with `Unauthorized`, ask the person to sign in: in Claude Code,
+open `/mcp`, pick the `lightspeed` server and authenticate; in the Claude apps, connect
+Lightspeed in the connector settings. You can't do this for them. Then call `list_projects`:
 an empty list means connected.
 
 Studio time and generative models use credits. The person adds credits and sees their usage at

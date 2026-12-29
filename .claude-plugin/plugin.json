@@ -2,7 +2,7 @@
   "name": "lightspeed",
   "displayName": "Lightspeed",
   "version": "1.0.0",
-  "description": "Make and edit video, images, audio and 3D models from Claude Code, in a remote GPU studio. What you make comes back as a link you can open and share.",
+  "description": "Make and edit video, images, audio and 3D models from Claude, in a remote GPU studio. What you make comes back as a link you can open and share.",
   "author": {
     "name": "Lightspeed",
     "url": "https://www.tolightspeed.com",

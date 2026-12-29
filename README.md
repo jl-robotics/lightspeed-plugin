@@ -1,10 +1,10 @@
-# Lightspeed for Claude Code
+# Lightspeed for Claude
 
-Make and edit video, images, audio and 3D models from Claude Code. The work happens in a
+Make and edit video, images, audio and 3D models from Claude. The work happens in a
 [Lightspeed](https://www.tolightspeed.com) studio, a remote sandbox with a GPU, and what you
 make comes back as a link you can open and share.
 
-## Install
+## Install in Claude Code
 
 ```
 /plugin marketplace add jl-robotics/lightspeed-plugin
