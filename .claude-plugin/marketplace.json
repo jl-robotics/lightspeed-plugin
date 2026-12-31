@@ -9,7 +9,7 @@
     {
       "name": "lightspeed",
       "source": "./",
-      "description": "Make and edit video, images, audio and 3D models from Claude, in a remote GPU studio."
+      "description": "Edit video with Claude and your team, on a shared board. Cut, caption, clean up sound and make versions in a remote GPU studio."
     }
   ]
 }

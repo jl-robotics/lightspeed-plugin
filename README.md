@@ -1,8 +1,9 @@
 # Lightspeed for Claude
 
-Make and edit video, images, audio and 3D models from Claude. The work happens in a
-[Lightspeed](https://www.tolightspeed.com) studio, a remote sandbox with a GPU, and what you
-make comes back as a link you can open and share.
+Edit video together with Claude. Cut recordings, add captions and titles, clean up sound, and
+make versions for every format. The work happens in a [Lightspeed](https://www.tolightspeed.com)
+studio, a remote sandbox with a GPU, and sits on a shared board where you, your team and Claude
+can edit and comment. What you make comes back as a link you can open and share.
 
 ## Install in Claude Code
 
@@ -18,9 +19,9 @@ Then open `/mcp`, pick `lightspeed`, and sign in or create an account in your br
 Ask for what you want:
 
 - "Cut this recording down to a 30-second reel with captions"
-- "Generate a product photo of this mug on a wooden table"
-- "Make a voice-over for this script and put music under it"
-- "Design a wall bracket for a 25 mm pipe that I can 3D print"
+- "Take out the pauses and clean up the voice"
+- "Make square and vertical versions of this ad"
+- "Put these three cuts on the board so my team can comment"
 
 ## What is in it
 
@@ -29,6 +30,12 @@ Ask for what you want:
 - **A skill**, `lightspeed`, that tells Claude when to use Lightspeed and how to start.
 
 The plugin has no hooks and runs no code on your computer.
+
+## AI generation
+
+Lightspeed is built around editing and working together, but the server this plugin connects to
+also has tools that generate images, video, speech, music, sound effects and 3D models with AI
+models, and the skill covers them. They cost credits.
 
 ## Data and cost
 
