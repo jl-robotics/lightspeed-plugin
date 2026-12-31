@@ -2,7 +2,7 @@
   "name": "lightspeed",
   "displayName": "Lightspeed",
   "version": "1.1.0",
-  "description": "Edit video with Claude and your team, on a shared board. Cut, caption, clean up sound and make versions in a remote GPU studio.",
+  "description": "Edit video, images and music in Claude with your team, on a shared board. Cut, caption, clean up sound and make versions in a remote GPU studio.",
   "author": {
     "name": "Lightspeed",
     "url": "https://www.tolightspeed.com",

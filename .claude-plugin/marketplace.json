@@ -9,7 +9,7 @@
     {
       "name": "lightspeed",
       "source": "./",
-      "description": "Edit video with Claude and your team, on a shared board. Cut, caption, clean up sound and make versions in a remote GPU studio."
+      "description": "Edit video, images and music in Claude with your team, on a shared board. Cut, caption, clean up sound and make versions in a remote GPU studio."
     }
   ]
 }

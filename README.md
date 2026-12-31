@@ -1,6 +1,6 @@
 # Lightspeed for Claude
 
-Edit video together with Claude. Cut recordings, add captions and titles, clean up sound, and
+Edit video, images and music in Claude with your team. Cut recordings, add captions and titles, clean up sound, and
 make versions for every format. The work happens in a [Lightspeed](https://www.tolightspeed.com)
 studio, a remote sandbox with a GPU, and sits on a shared board where you, your team and Claude
 can edit and comment. What you make comes back as a link you can open and share.
