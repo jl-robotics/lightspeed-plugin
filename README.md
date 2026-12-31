@@ -31,12 +31,6 @@ Ask for what you want:
 
 The plugin has no hooks and runs no code on your computer.
 
-## AI generation
-
-Lightspeed is built around editing and working together, but the server this plugin connects to
-also has tools that generate images, video, speech, music, sound effects and 3D models with AI
-models, and the skill covers them. They cost credits.
-
 ## Data and cost
 
 Files Claude uploads to a studio are stored on Lightspeed's servers, and anyone with a project's
