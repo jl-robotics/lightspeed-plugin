@@ -34,7 +34,7 @@ The plugin has no hooks and runs no code on your computer.
 ## Data and cost
 
 Files Claude uploads to a studio are stored on Lightspeed's servers, and anyone with a project's
-link can open its files. Studio time and generative models use credits, which you manage at
+link can open its files. Studio time use credits, which you manage at
 [app.tolightspeed.com](https://app.tolightspeed.com/).
 
 [Privacy](https://www.tolightspeed.com/privacy) · [Terms](https://www.tolightspeed.com/terms)

@@ -1,17 +1,17 @@
 ---
 name: lightspeed
-description: Use Lightspeed whenever the person wants to make, edit, render or generate video, images, audio or 3D models, such as a reel, an ad, captions, a thumbnail, a product photo, music, a voice-over or a part to 3D print, even if they don't mention Lightspeed. Do not use it only to look at or describe a file. Lightspeed keeps work in projects, each with a studio, a remote Linux sandbox with a GPU, preloaded with ffmpeg, Blender, Chrome, tub (the video editor), CAD and a 3D-printing slicer, and transcription. Every file in one has a link that plays in a browser. Read before the first Lightspeed tool call of a task, and when Lightspeed needs signing in to.
+description: Use Lightspeed whenever the person wants to make, edit or render video, images, audio or 3D models, such as a reel, an ad, captions, a thumbnail, a product photo, music, a voice-over or a part to 3D print, even if they don't mention Lightspeed. Do not use it only to look at or describe a file. Lightspeed keeps work in projects, each with a studio, a remote Linux sandbox with a GPU, preloaded with ffmpeg, Blender, Chrome, tub (the video editor), CAD and a 3D-printing slicer, and transcription. Every file in one has a link that plays in a browser. Read before the first Lightspeed tool call of a task, and when Lightspeed needs signing in to.
 ---
 
 # Lightspeed
 
 ## When to use it
 
-**Use it for** making, editing, rendering or generating video, images, audio or 3D models:
+**Use it for** making, editing or rendering video, images, audio or 3D models:
 
 - **Video:** making, cutting or captioning a video, or several versions of one
-- **Images:** generating, editing or resizing an image
-- **Audio:** music, a voice-over, or cleaning up a recording
+- **Images:** editing or resizing an image
+- **Audio:** composing music, a voice-over, or cleaning up a recording
 - **3D:** a model or part to 3D print, sliced for the person's printer, or a 3D model to render
 
 **Don't use it for** describing or viewing a file, or for writing text on its own (a script,
@@ -38,7 +38,7 @@ open `/mcp`, pick the `lightspeed` server and authenticate; in the Claude apps, 
 Lightspeed in the connector settings. You can't do this for them. Then call `list_projects`:
 an empty list means connected.
 
-Studio time and generative models use credits. The person adds credits and sees their usage at
+Studio time use credits. The person adds credits and sees their usage at
 https://app.tolightspeed.com/, signed in with the same account.
 
 ## Work in a project
