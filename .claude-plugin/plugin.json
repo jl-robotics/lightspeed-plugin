@@ -1,8 +1,8 @@
 {
   "name": "lightspeed",
   "displayName": "Lightspeed",
-  "version": "1.0.0",
-  "description": "Make and edit video, images, audio and 3D models from Claude, in a remote GPU studio. What you make comes back as a link you can open and share.",
+  "version": "1.1.0",
+  "description": "Edit video, images and music in Claude with your team, on a shared board. Cut, caption, clean up sound and make versions in a remote GPU studio.",
   "author": {
     "name": "Lightspeed",
     "url": "https://www.tolightspeed.com",
@@ -10,14 +10,11 @@
   },
   "homepage": "https://www.tolightspeed.com",
   "keywords": [
-    "video",
     "video-editing",
-    "image",
-    "audio",
-    "music",
-    "voice-over",
+    "video",
+    "collaboration",
     "captions",
-    "3d",
+    "audio",
     "rendering",
     "mcp"
   ],

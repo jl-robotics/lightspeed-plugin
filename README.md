@@ -1,8 +1,9 @@
 # Lightspeed for Claude
 
-Make and edit video, images, audio and 3D models from Claude. The work happens in a
-[Lightspeed](https://www.tolightspeed.com) studio, a remote sandbox with a GPU, and what you
-make comes back as a link you can open and share.
+Edit video, images and music in Claude with your team. Cut recordings, add captions and titles, clean up sound, and
+make versions for every format. The work happens in a [Lightspeed](https://www.tolightspeed.com)
+studio, a remote sandbox with a GPU, and sits on a shared board where you, your team and Claude
+can edit and comment. What you make comes back as a link you can open and share.
 
 ## Install in Claude Code
 
@@ -18,9 +19,9 @@ Then open `/mcp`, pick `lightspeed`, and sign in or create an account in your br
 Ask for what you want:
 
 - "Cut this recording down to a 30-second reel with captions"
-- "Generate a product photo of this mug on a wooden table"
-- "Make a voice-over for this script and put music under it"
-- "Design a wall bracket for a 25 mm pipe that I can 3D print"
+- "Take out the pauses and clean up the voice"
+- "Make square and vertical versions of this ad"
+- "Put these three cuts on the board so my team can comment"
 
 ## What is in it
 
@@ -33,7 +34,7 @@ The plugin has no hooks and runs no code on your computer.
 ## Data and cost
 
 Files Claude uploads to a studio are stored on Lightspeed's servers, and anyone with a project's
-link can open its files. Studio time and generative models use credits, which you manage at
+link can open its files. Studio time use credits, which you manage at
 [app.tolightspeed.com](https://app.tolightspeed.com/).
 
 [Privacy](https://www.tolightspeed.com/privacy) · [Terms](https://www.tolightspeed.com/terms)
